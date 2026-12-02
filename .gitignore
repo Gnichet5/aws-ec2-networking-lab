@@ -1,0 +1,6 @@
+.env
+*.pem
+*.ppk
+*.log
+.DS_Store
+Thumbs.db
